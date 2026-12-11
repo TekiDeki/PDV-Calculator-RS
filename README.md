@@ -1,24 +1,24 @@
 # PDV Calculator RS 2026
 
-Calculator PDV Serbia 2026. PDV 20% și 10%. Fără PDV → cu PDV, cu PDV → fără PDV. Coeficienți 2026 (RS). Single-file, offline, fără server.
+VAT Calculator Serbia 2026. VAT 20% and 10%. Excl. → Incl. VAT, Incl. → Excl. VAT. 2026 coefficients (RS). Single-file, offline, no server.
 
-## Utilizare
+## Usage
 
-Deschide `index.html` în orice browser modern. Introdu suma și selectează rata PDV, apoi apasă "Calculatează". Toate verificările rulează local, în browser. Nicio dată nu este trimisă pe server.
+Open `index.html` in any modern browser. Enter the amount and select the VAT rate, then press "Calculate". All calculations run locally in the browser. No data is sent to the server.
 
-## Caracteristici
+## Features
 
-- Fără PDV → cu PDV
-- Cu PDV → fără PDV
-- Rata PDV 20% (standard) / 10% (redus)
-- Rezultat detaliat: bază, PDV, total
+- Excl. → Incl. VAT
+- Incl. → Excl. VAT
+- VAT rate 20% (standard) / 10% (reduced)
+- Detailed result: base, VAT, total
 - Offline, single file
 
-## Coeficienți 2026 (RS)
+## 2026 Coefficients (RS)
 
-- PDV standard: 20%
-- PDV redus: 10%
+- Standard VAT: 20%
+- Reduced VAT: 10%
 
-## Licență
+## License
 
 Apache-2.0
