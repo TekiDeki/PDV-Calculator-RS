@@ -2,6 +2,10 @@
 
 VAT Calculator Serbia 2026. VAT 20% and 10%. Excl. → Incl. VAT, Incl. → Excl. VAT. 2026 coefficients (RS). Single-file, offline, no server.
 
+Or visit the live version: https://tekideki.github.io/PDV-Calculator-RS/
+
+Source: https://github.com/TekiDeki/PDV-Calculator-RS
+
 ## Usage
 
 Open `index.html` in any modern browser. Enter the amount and select the VAT rate, then press "Calculate". All calculations run locally in the browser. No data is sent to the server.
@@ -21,4 +25,8 @@ Open `index.html` in any modern browser. Enter the amount and select the VAT rat
 
 ## License
 
-Apache-2.0
+Apache-2.0. See `LICENSE`.
+
+## Sponsor
+
+Support TekiDeki: https://paypal.me/TekiDeki
